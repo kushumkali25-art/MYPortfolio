@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of Kushum Kali Maurya, Full Stack Developer" />
+  <title>Kushum Kali Maurya | Full Stack Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=DM+Serif+Display&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    try {
+      var saved = localStorage.getItem("theme");
+      if (saved) document.documentElement.setAttribute("data-theme", saved);
+    } catch (e) { }
+  </script>
+</head>
+
+<body>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home">Kushum<span class="dot">.</span></a>
+      <nav id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn" id="themeBtn" aria-label="Change theme">&#9790;</button>
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="Open menu">&#9776;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero container">
+      <div class="hero-text">
+        <p class="label">Full Stack Developer &middot; BCA Student</p>
+        <h1>Kushum Kali Maurya<span class="dot">.</span></h1>
+        <p class="intro">
+          I build fast, modern and real-life web apps with React, Node.js,
+          Express and MongoDB, from the design you see to the database
+          behind it. Open to internships and junior developer roles.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-solid" href="#contact">Get in Touch &#8599;</a>
+          <a class="btn btn-line" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+          <a class="btn btn-line" href="resume.pdf" download>Download</a>
+        </div>
+
+        <div class="social-row">
+          <a href="https://github.com/kushumkali25-art" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/kushumkali-maurya-0244453b6/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:kushumkali25@navgurukul.org">Email</a>
+        </div>
+      </div>
+
+      <figure class="photo">
+        <div class="photo-circle">
+          <img src="photo.png" alt="Kushum Kali Maurya" />
+        </div>
+        <figcaption>
+          <span>Kushum Kali Maurya</span>
+          <span>BCA &middot; Eternal University</span>
+        </figcaption>
+      </figure>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track" id="marquee"></div>
+    </div>
+
+    <section id="about" class="container">
+      <div class="section-head">
+        <h2>About Me<span class="dot">.</span></h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p>
+            I am Kushum, a BCA student at Eternal University passionate about turning ideas into working web
+            applications. I focus on building responsive user interfaces, reliable backend systems, and secure database
+            architectures. From designing clean frontend screens to writing server-side logic, I enjoy crafting
+            end-to-end digital solutions that solve real-world problems.
+          </p><b></b>
+          <p>
+            I completed the Young Founders School Virtual Internship 2026,
+            where I worked on an Interactive Financial Dashboard. I keep
+            learning by building real projects, and I care about writing
+            clean and simple code.
+          </p>
+        </div>
+        <div class="facts">
+          <div class="fact"><small>Education</small>
+            <p>BCA, Eternal University</p>
+          </div>
+          <div class="fact"><small>Internship</small>
+            <p>YFS Virtual Internship 2026</p>
+          </div>
+          <div class="fact"><small>Focus</small>
+            <p>Full Stack Web Development</p>
+          </div>
+          <div class="fact"><small>Status</small>
+            <p>Open to work</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="container">
+      <div class="section-head">
+        <h2>Skills<span class="dot">.</span></h2>
+      </div>
+      <div class="skills-grid">
+        <div class="skill-col">
+          <h3>Frontend</h3>
+          <div class="chips">
+            <span>HTML5</span><span>CSS3</span><span>JavaScript</span>
+            <span>React</span><span>Redux Toolkit</span>
+          </div>
+        </div>
+        <div class="skill-col">
+          <h3>Backend</h3>
+          <div class="chips">
+            <span>Node.js</span><span>Express.js</span><span>MongoDB</span>
+            <span>Mongoose</span><span>REST API</span>
+          </div>
+        </div>
+        <div class="skill-col">
+          <h3>Tools</h3>
+          <div class="chips">
+            <span>Git</span><span>GitHub</span><span>VS Code</span>
+            <span>Linux</span><span>Postman</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <div class="section-head">
+        <h2>Projects<span class="dot">.</span></h2>
+      </div>
+      <div class="project-grid" id="projectGrid"></div>
+    </section>
+
+    <section id="experience" class="container">
+      <div class="section-head">
+        <h2>Experience &amp; Education<span class="dot">.</span></h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <p class="when">2026</p>
+          <div>
+            <h3>YFS Virtual Internship Program</h3>
+            <p class="org">Young Founders School</p>
+            <p>
+              Worked on Interactive Financial Dashboard Development, from
+              design to data visualization.
+            </p>
+          </div>
+        </div>
+        <div class="timeline-item">
+          <p class="when">Pursuing</p>
+          <div>
+            <h3>Bachelor of Computer Applications (BCA)</h3>
+            <p class="org">Eternal University</p>
+            <p>Studying computer applications and building full stack projects.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <div class="section-head">
+        <h2>Contact Me<span class="dot">.</span></h2>
+      </div>
+      <p class="contact-intro">
+        I am open to internships and junior developer roles. Send me a
+        message anytime, I would love to hear from you.
+      </p>
+
+      <div class="contact-grid">
+        <a class="contact-card" href="mailto:kushumkali25@navgurukul.org">
+          <small>Email</small>
+          <span>kushumkali25@navgurukul.org</span>
+          <i>&#8599;</i>
+        </a>
+        <a class="contact-card" href="tel:+917497924688">
+          <small>Phone</small>
+          <span>+91 7497924688</span>
+          <i>&#8599;</i>
+        </a>
+        <a class="contact-card" href="https://github.com/kushumkali25-art" target="_blank" rel="noopener">
+          <small>GitHub</small>
+          <span>github.com/kushumkali25-art</span>
+          <i>&#8599;</i>
+        </a>
+        <a class="contact-card" href="https://www.linkedin.com/in/kushumkali-maurya-0244453b6/" target="_blank"
+          rel="noopener">
+          <small>LinkedIn</small>
+          <span>Kushum Kali Maurya</span>
+          <i>&#8599;</i>
+        </a>
+      </div>
+
+      <div class="hero-actions">
+        <a class="btn btn-solid" href="resume.pdf" target="_blank" rel="noopener">View Resume</a>
+        <a class="btn btn-line" href="resume.pdf" download>Download Resume</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer container">
+    <p>&copy; <span id="year">2026</span> Kushum Kali Maurya. Built with HTML, CSS and JavaScript.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
